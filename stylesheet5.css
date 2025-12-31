@@ -1,0 +1,67 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+
+.navbar {
+    display: flex;
+    gap: 20px;
+    padding: 15px 30px;
+    background-color: #2c3e50;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #ecf0f1;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #3498db;
+}
+
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: #2c3e50;
+}
+
+
+.job-listings {
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #f9f9f9;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.job-listings h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.job-listings ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.job-listings li {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #34495e;
+}
+
+
+@media(max-width: 650px) {
+    .job-listings {
+        padding: 20px;
+        margin: 20px;
+    }
+}

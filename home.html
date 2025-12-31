@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Guidance</title>
+    <link rel="stylesheet" href="stylesheet2.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="home.html">Login</a>
+    <a href="job.html">Personal Details</a>
+    <a href="companies.html">Jobs</a>
+</nav>
+
+<div class="container">
+    <div class="main">
+        <h1>Career Guidance</h1>
+        <h3>Enter your login credentials</h3>
+
+        <form id="loginForm">
+            <label>Username:</label>
+            <input type="text" id="username" required>
+
+            <label>Password:</label>
+            <input type="password" id="password" required>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    window.location.href = "job.html";
+});
+</script>
+
+</body>
+</html>

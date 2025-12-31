@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Career Guidance - Personal Details</title>
+    <link rel="stylesheet" href="stylesheet4.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="home.html">Login</a>
+    <a href="job.html">Personal Details</a>
+    <a href="companies.html">Jobs</a>
+</nav>
+
+<div class="container">
+    <h2>Personal Details</h2>
+
+    <form id="personalForm">
+
+        <label>Full Name</label>
+        <input type="text" id="fullname" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Mobile</label>
+        <input type="tel" id="mobile" required>
+
+        <label>Degree</label>
+        <select id="degree" required>
+            <option value="">Select Degree</option>
+            <option value="BE">B.E / B.Tech</option>
+            <option value="BSc">B.Sc</option>
+            <option value="BCA">BCA</option>
+            <option value="BCom">B.Com</option>
+            <option value="BA">B.A</option>
+            <option value="ME">M.E / M.Tech</option>
+            <option value="MSc">M.Sc</option>
+            <option value="MBA">MBA</option>
+        </select>
+
+        <label>Course</label>
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option value="CSE">Computer Science Engineering</option>
+            <option value="IT">Information Technology</option>
+            <option value="AIML">AI & Machine Learning</option>
+            <option value="DS">Data Science</option>
+            <option value="Cyber">Cyber Security</option>
+            <option value="ECE">Electronics & Communication</option>
+            <option value="EEE">Electrical & Electronics</option>
+            <option value="Mech">Mechanical Engineering</option>
+            <option value="Civil">Civil Engineering</option>
+            <option value="Commerce">Commerce</option>
+            <option value="Arts">Arts</option>
+        </select>
+
+        
+
+        <label>Experience</label>
+<div class="gender">
+    <input type="radio" name="exp" value="fresher" required> Fresher
+    <input type="radio" name="exp" value="experience"> Experienced
+</div>
+
+
+<div id="experienceBox" style="display:none;">
+    <label>Years of Experience</label>
+    <select id="years">
+        <option value="">Select Years</option>
+        <option value="1-2">1 – 2 Years</option>
+        <option value="3-5">3 – 5 Years</option>
+        <option value="6-10">6 – 10 Years</option>
+        <option value="10+">More than 10 Years</option>
+    </select>
+</div>
+
+
+        <button type="submit" style="margin-top:15px;">Submit</button>
+    </form>
+</div>
+
+<script src="script2.js"></script>
+</body>
+</html>
